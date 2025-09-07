@@ -3,7 +3,6 @@ import pandas as pd
 from sentence_transformers import SentenceTransformer
 import chromadb
 from google.adk.agents import Agent
-
 GEMINI_MODEL = "gemini-2.5-flash"
 
 # Build a robust path to the data file relative to the script's location

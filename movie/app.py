@@ -1,5 +1,5 @@
 import streamlit as st
-from agent_movie import root_agent
+from movie_agent import agent
 
 st.set_page_config(page_title="🎬 Movie Recommender", layout="wide")
 
@@ -10,7 +10,7 @@ query = st.text_input("🎤 What kind of movie are you in the mood for?")
 
 if st.button("Recommend"):
     if query:
-        response = root_agent.run(query)
+        response = agent.run(query)
         st.write("### 🎬 Recommendations")
         st.write(response)
     else:
